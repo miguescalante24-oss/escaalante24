@@ -1,401 +1,295 @@
-
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Escaalante24: diseño y desarrollo de páginas web profesionales para negocios y profesionales.">
-    <meta name="theme-color" content="#111111">
-
-    <title>Escaalante24 | Diseño y desarrollo web</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Escaalante24 · Miguel Ángel Escalante: desarrollador web en formación (DAW). Diseño y desarrollo de webs modernas, rápidas y adaptadas a cada negocio.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Escaalante24 | Diseño y desarrollo web">
+<meta property="og:description" content="Ideas que toman forma. Proyectos que conectan.">
+<meta property="og:type" content="website">
+<title>Escaalante24 | Diseño y desarrollo web</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090909'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='%23d6ff4a'%3E24%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-
 <body>
-
-    <!-- CABECERA -->
-    <header>
-
-        <h1>
-            <a href="#inicio">ESCAALANTE24</a>
-        </h1>
-
-        <button class="menu-toggle" id="menu-toggle" type="button"
-            aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
-            ☰
-        </button>
-
-        <nav id="menu" aria-label="Menú principal">
-            <a href="#inicio">INICIO</a>
-            <a href="#servicios">SERVICIOS</a>
-            <a href="#proyectos">PROYECTOS</a>
-            <a href="#sobre-mi">SOBRE MÍ</a>
-            <a href="#proceso">PROCESO</a>
-            <a href="#contacto">CONTACTO</a>
-        </nav>
-
-    </header>
-
-
-    <main id="contenido">
-
-        <!-- PORTADA -->
-        <section id="inicio">
-
-            <p class="subtitulo">DISEÑO Y DESARROLLO WEB</p>
-
-            <h2>Tu presencia digital empieza aquí.</h2>
-
-            <p class="texto-portada">
-                Diseño y desarrollo páginas web modernas, funcionales
-                y adaptadas a las necesidades de cada negocio y profesional.
-            </p>
-
-            <div class="acciones-portada">
-                <a href="#contacto" class="boton">HABLEMOS</a>
-                <a href="#proyectos" class="boton boton-secundario">VER PROYECTOS</a>
-            </div>
-
-        </section>
-
-
-        <!-- SERVICIOS -->
-        <section id="servicios">
-
-            <div class="encabezado-seccion">
-                <p class="subtitulo">QUÉ PUEDO HACER POR TI</p>
-                <h2>Servicios</h2>
-
-                <p>
-                    Soluciones digitales pensadas para mejorar la presencia
-                    online de tu negocio o proyecto.
-                </p>
-            </div>
-
-            <div class="contenedor-servicios">
-
-                <article class="tarjeta-servicio">
-                    <span class="numero-servicio">01</span>
-                    <h3>Diseño web corporativo</h3>
-                    <p>
-                        Páginas web profesionales para empresas y negocios
-                        que quieren mostrar sus servicios y transmitir confianza.
-                    </p>
-                </article>
-
-                <article class="tarjeta-servicio">
-                    <span class="numero-servicio">02</span>
-                    <h3>Landing pages</h3>
-                    <p>
-                        Páginas enfocadas en presentar un producto, servicio
-                        o campaña y conseguir nuevos clientes.
-                    </p>
-                </article>
-
-                <article class="tarjeta-servicio">
-                    <span class="numero-servicio">03</span>
-                    <h3>Portfolio personal</h3>
-                    <p>
-                        Webs personales para profesionales que quieren
-                        presentar sus trabajos, experiencia y habilidades.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROYECTOS -->
-        <section id="proyectos">
-
-            <div class="encabezado-seccion">
-                <p class="subtitulo">TRABAJOS REALIZADOS</p>
-                <h2>Mis proyectos</h2>
-
-                <p>
-                    Una selección de proyectos en los que he trabajado,
-                    experimentando con el diseño y el desarrollo web.
-                </p>
-            </div>
-
-            <div class="contenedor-proyectos">
-
-                <article class="tarjeta-proyecto">
-
-                    <div class="imagen-proyecto">
-                        <img src="img/guerrieventos.jpg" alt="Vista previa de la web GuerriEventos">
-                    </div>
-
-                    <div class="info-proyecto">
-
-                        <p class="categoria-proyecto">DISEÑO Y DESARROLLO WEB</p>
-
-                        <h3>GuerriEventos</h3>
-
-                        <p>
-                            Página web para una empresa de organización
-                            y animación de eventos, con información sobre
-                            sus servicios, galería y formulario de contacto.
-                        </p>
-
-                        <a href="https://guerri-eventos.pages.dev/" target="_blank" rel="noopener noreferrer">
-                            VISITAR PROYECTO →
-                        </a>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- SOBRE MÍ -->
-        <section id="sobre-mi">
-
-            <div class="encabezado-seccion">
-                <p class="subtitulo">CONÓCEME</p>
-                <h2>Sobre mí</h2>
-            </div>
-
-            <div class="contenido-sobre-mi">
-
-                <div class="texto-sobre-mi">
-
-                    <h3>Convirtiendo ideas en experiencias digitales.</h3>
-
-                    <p>
-                        Actualmente estoy formándome en Desarrollo de Aplicaciones Web
-                        y desarrollando mis habilidades en diseño y programación web.
-                    </p>
-
-                    <p>
-                        A través de Escaalante24, busco transformar ideas en páginas
-                        web modernas, intuitivas y adaptadas a las necesidades
-                        de cada proyecto.
-                    </p>
-
-                    <p>
-                        Me gusta cuidar los detalles, buscar soluciones prácticas
-                        y crear experiencias digitales que no solo tengan una
-                        buena apariencia, sino que también sean fáciles de utilizar.
-                    </p>
-
-                    <p>
-                        Estoy en constante aprendizaje y abierto a nuevos proyectos
-                        que me permitan seguir creciendo profesionalmente.
-                    </p>
-
-                </div>
-
-                <div class="tarjeta-identidad">
-
-                    <span class="identidad-etiqueta">DISEÑO Y DESARROLLO WEB</span>
-
-                    <h3>ESCAALANTE<span>24</span></h3>
-
-                    <div class="identidad-linea"></div>
-
-                    <p class="identidad-frase">
-                        Ideas que toman forma. Proyectos que conectan.
-                    </p>
-
-                    <div class="identidad-valores">
-
-                        <div>
-                            <span>01</span>
-                            <p>CREATIVIDAD</p>
-                        </div>
-
-                        <div>
-                            <span>02</span>
-                            <p>COMPROMISO</p>
-                        </div>
-
-                        <div>
-                            <span>03</span>
-                            <p>ATENCIÓN AL DETALLE</p>
-                        </div>
-
-                    </div>
-
-                    <span class="identidad-pie">ESCAALANTE24.COM</span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROCESO -->
-        <section id="proceso">
-
-            <div class="encabezado-seccion">
-                <p class="subtitulo">CÓMO TRABAJO</p>
-                <h2>Un proceso sencillo y transparente</h2>
-                <p>
-                    Cada proyecto sigue una serie de pasos para conseguir
-                    un resultado adaptado a tus necesidades.
-                </p>
-            </div>
-
-            <div class="contenedor-proceso">
-
-                <article class="paso-proceso">
-                    <span class="numero-proceso">01</span>
-                    <h3>Primera toma de contacto</h3>
-                    <p>
-                        Hablamos sobre tu negocio, tus objetivos y qué necesitas
-                        conseguir con tu página web.
-                    </p>
-                </article>
-
-                <article class="paso-proceso">
-                    <span class="numero-proceso">02</span>
-                    <h3>Planificación y diseño</h3>
-                    <p>
-                        Definimos la estructura de la web, su contenido
-                        y la línea visual del proyecto.
-                    </p>
-                </article>
-
-                <article class="paso-proceso">
-                    <span class="numero-proceso">03</span>
-                    <h3>Desarrollo</h3>
-                    <p>
-                        Construyo la página web y adapto su funcionamiento
-                        a ordenadores, tablets y móviles.
-                    </p>
-                </article>
-
-                <article class="paso-proceso">
-                    <span class="numero-proceso">04</span>
-                    <h3>Revisión y entrega</h3>
-                    <p>
-                        Revisamos el resultado, realizamos los ajustes acordados
-                        y dejamos la web preparada para su publicación.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACTO -->
-        <section id="contacto">
-
-            <div class="encabezado-seccion">
-                <p class="subtitulo">EMPECEMOS A TRABAJAR</p>
-                <h2>¿Tienes un proyecto en mente?</h2>
-                <p>
-                    Cuéntame qué necesitas y hablamos sobre cómo puedo ayudarte
-                    a llevar tu proyecto a internet.
-                </p>
-            </div>
-
-            <div class="contenedor-contacto">
-
-                <div class="informacion-contacto">
-
-                    <h3>Hablemos de tu proyecto.</h3>
-
-                    <p>
-                        Tanto si tienes una idea clara como si necesitas
-                        orientación, estaré encantado de conocer tu propuesta.
-                    </p>
-
-                    <p>
-                        Rellena el formulario y me pondré en contacto contigo
-                        para conocer mejor lo que necesitas.
-                    </p>
-
-                </div>
-
-                <form id="form-contacto" action="https://formspree.io/f/mdezneoj" method="POST">
-
-                    <div class="campo-formulario">
-                        <label for="nombre">Nombre</label>
-                        <input type="text" id="nombre" name="nombre"
-                            placeholder="Tu nombre" required>
-                    </div>
-
-                    <div class="campo-formulario">
-                        <label for="email">Correo electrónico</label>
-                        <input type="email" id="email" name="email"
-                            placeholder="tucorreo@ejemplo.com" required>
-                    </div>
-
-                    <div class="campo-formulario">
-                        <label for="servicio">¿Qué servicio necesitas?</label>
-                        <select id="servicio" name="servicio" required>
-                            <option value="">Selecciona una opción</option>
-                            <option value="Diseño web corporativo">Diseño web corporativo</option>
-                            <option value="Landing page">Landing page</option>
-                            <option value="Portfolio personal">Portfolio personal</option>
-                            <option value="Otro proyecto">Otro proyecto</option>
-                        </select>
-                    </div>
-
-                    <div class="campo-formulario">
-                        <label for="mensaje">Cuéntame un poco sobre tu proyecto</label>
-                        <textarea id="mensaje" name="mensaje" rows="6"
-                            placeholder="Explícame qué tienes en mente..." required></textarea>
-                    </div>
-
-                    <button type="submit" class="boton boton-enviar">
-                        ENVIAR MENSAJE
-                    </button>
-
-                </form>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- PIE DE PÁGINA -->
-    <footer>
-
-        <p>© 2026 ESCAALANTE24. TODOS LOS DERECHOS RESERVADOS.</p>
-
-        <div class="redes-sociales">
-
-            <a href="https://www.linkedin.com/in/miguel-angel-escalante/"
-                target="_blank" rel="noopener noreferrer">
-                LINKEDIN
-            </a>
-
-            <a href="https://github.com/miguescalante24-oss"
-                target="_blank" rel="noopener noreferrer">
-                GITHUB
-            </a>
-
-            <a href="https://www.instagram.com/miguesc___/"
-                target="_blank" rel="noopener noreferrer">
-                INSTAGRAM
-            </a>
-
+<div class="progreso" id="progreso"></div>
+
+<header id="cabecera">
+  <h1><a href="#inicio">ESCAALANTE<span>24</span></a></h1>
+  <nav id="menu" aria-label="Menú principal">
+    <a href="#inicio">INICIO</a>
+    <a href="#servicios">SERVICIOS</a>
+    <a href="#habilidades">STACK</a>
+    <a href="#proyectos">PROYECTOS</a>
+    <a href="#sobre-mi">SOBRE MÍ</a>
+    <a href="#proceso">PROCESO</a>
+    <a href="#contacto" class="nav-cta">CONTACTO</a>
+  </nav>
+  <div class="acciones-cabecera">
+    <button class="tema-toggle" id="tema-toggle" type="button" aria-label="Cambiar tema claro/oscuro">◐</button>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- PORTADA -->
+<section id="inicio">
+  <div class="fondo-portada" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="estado reveal"><span class="punto"></span> Abierto a nuevas oportunidades y proyectos</p>
+  <p class="subtitulo reveal">DISEÑO Y DESARROLLO WEB</p>
+  <h2 class="reveal">Tu presencia digital <em>empieza aquí.</em></h2>
+  <p class="texto-portada reveal">
+    Soy Miguel Ángel, desarrollador web en formación. Diseño y desarrollo páginas
+    web modernas, funcionales y adaptadas a las necesidades de cada negocio y profesional.
+  </p>
+  <div class="acciones-portada reveal">
+    <a href="#contacto" class="boton">HABLEMOS →</a>
+    <a href="#proyectos" class="boton boton-secundario">VER PROYECTOS</a>
+  </div>
+  <div class="datos-portada reveal">
+    <div><strong>HTML · CSS · JS</strong><span>Stack principal</span></div>
+    <div><strong>Mobile-first</strong><span>Diseño responsive</span></div>
+    <div><strong>DAW</strong><span>En formación</span></div>
+    <div><strong>En producción</strong><span>Proyecto online</span></div>
+  </div>
+</section>
+
+<div class="cinta" aria-hidden="true">
+  <div class="pista">
+    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>Git</span><span>GitHub</span><span>Cloudflare Pages</span><span>Accesibilidad</span><span>UI Design</span>
+    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>Git</span><span>GitHub</span><span>Cloudflare Pages</span><span>Accesibilidad</span><span>UI Design</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">QUÉ PUEDO HACER POR TI</p>
+    <h2>Servicios</h2>
+    <p>Soluciones digitales pensadas para mejorar la presencia online de tu negocio o proyecto.</p>
+  </div>
+  <div class="contenedor-servicios">
+    <article class="tarjeta-servicio reveal">
+      <span class="numero-servicio">01</span>
+      <h3>Diseño web corporativo</h3>
+      <p>Páginas web para empresas, pequeños negocios y profesionales que quieren presentar sus servicios en Internet y transmitir una imagen cuidada y profesional.</p>
+      <ul class="lista-servicio">
+        <li>Presentación de tu negocio y servicios.</li>
+        <li>Diseño adaptado a móviles y ordenadores.</li>
+        <li>Secciones de información y contacto.</li>
+        <li>Navegación clara e intuitiva.</li>
+      </ul>
+      <a href="#contacto" class="enlace-servicio">SOLICITAR INFORMACIÓN →</a>
+    </article>
+    <article class="tarjeta-servicio reveal">
+      <span class="numero-servicio">02</span>
+      <h3>Landing pages</h3>
+      <p>Páginas diseñadas para presentar una oferta, promocionar un servicio o dar visibilidad a una campaña concreta, con un objetivo claro.</p>
+      <ul class="lista-servicio">
+        <li>Presentación directa de tu propuesta.</li>
+        <li>Diseño centrado en el objetivo de la página.</li>
+        <li>Información organizada y fácil de consultar.</li>
+        <li>Botones y vías de contacto visibles.</li>
+      </ul>
+      <a href="#contacto" class="enlace-servicio">SOLICITAR INFORMACIÓN →</a>
+    </article>
+    <article class="tarjeta-servicio reveal">
+      <span class="numero-servicio">03</span>
+      <h3>Portfolio personal</h3>
+      <p>Páginas personales para profesionales, estudiantes y creativos que quieren mostrar sus trabajos, habilidades y experiencia.</p>
+      <ul class="lista-servicio">
+        <li>Presentación personal y profesional.</li>
+        <li>Galería de proyectos y trabajos.</li>
+        <li>Información sobre experiencia y habilidades.</li>
+        <li>Enlaces a redes y medios de contacto.</li>
+      </ul>
+      <a href="#contacto" class="enlace-servicio">SOLICITAR INFORMACIÓN →</a>
+    </article>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">CAJA DE HERRAMIENTAS</p>
+    <h2>Stack y <em>habilidades</em></h2>
+    <p>Las tecnologías con las que construyo y las que estoy incorporando a mi día a día.</p>
+  </div>
+  <div class="contenedor-habilidades">
+    <article class="grupo-habilidad reveal">
+      <h3>Frontend</h3>
+      <div class="etiquetas"><span>HTML5 semántico</span><span>CSS3 · Grid y Flexbox</span><span>JavaScript</span><span>Diseño responsive</span><span>Animaciones CSS</span><span>Accesibilidad básica</span></div>
+    </article>
+    <article class="grupo-habilidad reveal">
+      <h3>Herramientas</h3>
+      <div class="etiquetas"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Cloudflare Pages</span><span>Formspree</span><span>Google Fonts</span></div>
+    </article>
+    <article class="grupo-habilidad reveal">
+      <h3>En formación · DAW</h3>
+      <div class="etiquetas"><span>Programación</span><span>Bases de datos y SQL</span><span>Desarrollo backend</span><span>Frameworks web</span></div>
+    </article>
+    <article class="grupo-habilidad reveal">
+      <h3>Forma de trabajar</h3>
+      <div class="etiquetas"><span>Atención al detalle</span><span>Comunicación clara</span><span>Aprendizaje continuo</span><span>Resolución de problemas</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">TRABAJOS REALIZADOS</p>
+    <h2>Mis <em>proyectos</em></h2>
+    <p>Una selección de proyectos en los que he trabajado, experimentando con el diseño y el desarrollo web.</p>
+  </div>
+  <div class="contenedor-proyectos">
+
+    <article class="tarjeta-proyecto reveal">
+      <div class="imagen-proyecto">
+        <div class="navegador"><i></i><i></i><i></i><b>guerri-eventos.pages.dev</b></div>
+        <div class="pantalla">
+          <div class="pantalla-vacia"><span>GE</span><small>GuerriEventos</small></div>
+          <img src="img/guerrieventos.jpg" alt="Vista previa de la web GuerriEventos" loading="lazy" onerror="this.remove()">
         </div>
+      </div>
+      <div class="info-proyecto">
+        <p class="categoria-proyecto">DISEÑO Y DESARROLLO WEB</p>
+        <h3>GuerriEventos</h3>
+        <p>Página web para una empresa de organización y animación de eventos, con información sobre sus servicios, galería y formulario de contacto.</p>
+        <div class="etiquetas"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>Cloudflare Pages</span></div>
+        <a href="https://guerri-eventos.pages.dev/" target="_blank" rel="noopener noreferrer">VISITAR PROYECTO →</a>
+      </div>
+    </article>
 
-        <a href="#inicio">VOLVER ARRIBA ↑</a>
+    <article class="tarjeta-proyecto invertida reveal">
+      <div class="imagen-proyecto">
+        <div class="navegador"><i></i><i></i><i></i><b>escaalante24.com</b></div>
+        <div class="pantalla">
+          <div class="pantalla-vacia"><span>24</span><small>Escaalante24</small></div>
+        </div>
+      </div>
+      <div class="info-proyecto">
+        <p class="categoria-proyecto">PORTFOLIO PERSONAL</p>
+        <h3>Escaalante24</h3>
+        <p>Este mismo portfolio: diseño propio, sin plantillas ni frameworks, con tema claro/oscuro, animaciones suaves y un formulario de contacto funcional.</p>
+        <div class="etiquetas"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>Formspree</span></div>
+        <a href="https://github.com/miguescalante24-oss/escaalante24" target="_blank" rel="noopener noreferrer">VER CÓDIGO EN GITHUB →</a>
+      </div>
+    </article>
 
-    </footer>
+    <a href="#contacto" class="proyecto-futuro reveal">
+      <span>+</span>
+      <h3>Tu proyecto podría ser el siguiente</h3>
+      <p>Cuéntame tu idea →</p>
+    </a>
 
+  </div>
+</section>
 
-    <script src="js/script.js"></script>
+<!-- SOBRE MÍ -->
+<section id="sobre-mi">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">CONÓCEME</p>
+    <h2>Sobre <em>mí</em></h2>
+  </div>
+  <div class="contenido-sobre-mi">
+    <div class="texto-sobre-mi reveal">
+      <h3>Convirtiendo ideas en experiencias digitales.</h3>
+      <p>Actualmente estoy formándome en Desarrollo de Aplicaciones Web y desarrollando mis habilidades en diseño y programación web.</p>
+      <p>A través de Escaalante24, busco transformar ideas en páginas web modernas, intuitivas y adaptadas a las necesidades de cada proyecto.</p>
+      <p>Me gusta cuidar los detalles, buscar soluciones prácticas y crear experiencias digitales que no solo tengan una buena apariencia, sino que también sean fáciles de utilizar.</p>
+      <p>Estoy en constante aprendizaje y abierto a nuevos proyectos que me permitan seguir creciendo profesionalmente.</p>
+      <div class="acciones-portada">
+        <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer" class="boton">LINKEDIN →</a>
+        <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer" class="boton boton-secundario">GITHUB</a>
+      </div>
+    </div>
+    <div class="tarjeta-identidad reveal">
+      <span class="identidad-etiqueta">DISEÑO Y DESARROLLO WEB</span>
+      <h3>ESCAALANTE<span>24</span></h3>
+      <div class="identidad-linea"></div>
+      <p class="identidad-frase">Ideas que toman forma. Proyectos que conectan.</p>
+      <div class="identidad-valores">
+        <div><span>01</span><p>CREATIVIDAD</p></div>
+        <div><span>02</span><p>COMPROMISO</p></div>
+        <div><span>03</span><p>ATENCIÓN AL DETALLE</p></div>
+      </div>
+      <span class="identidad-pie">ESCAALANTE24.COM</span>
+    </div>
+  </div>
+</section>
 
+<!-- PROCESO -->
+<section id="proceso">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">CÓMO TRABAJO</p>
+    <h2>Un proceso <em>sencillo</em> y transparente</h2>
+    <p>Cada proyecto sigue una serie de pasos para conseguir un resultado adaptado a tus necesidades.</p>
+  </div>
+  <div class="contenedor-proceso">
+    <article class="paso-proceso reveal"><span class="numero-proceso">01</span><h3>Primera toma de contacto</h3><p>Hablamos sobre tu negocio, tus objetivos y qué necesitas conseguir con tu página web.</p></article>
+    <article class="paso-proceso reveal"><span class="numero-proceso">02</span><h3>Planificación y diseño</h3><p>Definimos la estructura de la web, su contenido y la línea visual del proyecto.</p></article>
+    <article class="paso-proceso reveal"><span class="numero-proceso">03</span><h3>Desarrollo</h3><p>Construyo la página web y adapto su funcionamiento a ordenadores, tablets y móviles.</p></article>
+    <article class="paso-proceso reveal"><span class="numero-proceso">04</span><h3>Revisión y entrega</h3><p>Revisamos el resultado, realizamos los ajustes acordados y dejamos la web preparada para su publicación.</p></article>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="encabezado-seccion reveal">
+    <p class="subtitulo">EMPECEMOS A TRABAJAR</p>
+    <h2>¿Tienes un <em>proyecto</em> en mente?</h2>
+    <p>Cuéntame qué necesitas y hablamos sobre cómo puedo ayudarte a llevar tu proyecto a internet.</p>
+  </div>
+  <div class="contenedor-contacto">
+    <div class="informacion-contacto reveal">
+      <h3>Hablemos de tu proyecto.</h3>
+      <p>Tanto si tienes una idea clara como si necesitas orientación, estaré encantado de conocer tu propuesta.</p>
+      <p>Rellena el formulario y me pondré en contacto contigo para conocer mejor lo que necesitas.</p>
+      <p class="contacto-enlaces">
+        <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.instagram.com/miguesc___/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </p>
+    </div>
+    <form id="form-contacto" class="reveal" action="https://formspree.io/f/mdezneoj" method="POST">
+      <div class="campo-formulario"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required></div>
+      <div class="campo-formulario"><label for="email">Correo electrónico</label><input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required></div>
+      <div class="campo-formulario"><label for="servicio">¿Qué servicio necesitas?</label>
+        <select id="servicio" name="servicio" required>
+          <option value="">Selecciona una opción</option>
+          <option value="Diseño web corporativo">Diseño web corporativo</option>
+          <option value="Landing page">Landing page</option>
+          <option value="Portfolio personal">Portfolio personal</option>
+          <option value="Oferta laboral">Oferta laboral</option>
+          <option value="Otro proyecto">Otro proyecto</option>
+        </select>
+      </div>
+      <div class="campo-formulario"><label for="mensaje">Cuéntame un poco sobre tu proyecto</label><textarea id="mensaje" name="mensaje" rows="6" placeholder="Explícame qué tienes en mente..." required></textarea></div>
+      <button type="submit" class="boton boton-enviar">ENVIAR MENSAJE →</button>
+      <p class="aviso-formulario" id="estado-form" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 ESCAALANTE24. TODOS LOS DERECHOS RESERVADOS.</p>
+  <div class="redes-sociales">
+    <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+    <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer">GITHUB</a>
+    <a href="https://www.instagram.com/miguesc___/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+  </div>
+  <a href="#inicio">VOLVER ARRIBA ↑</a>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>

@@ -237,4 +237,4 @@ footer a:hover{color:var(--acc)}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
-}
+} 

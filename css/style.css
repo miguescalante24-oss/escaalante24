@@ -175,6 +175,20 @@ footer a:hover { color: var(--acc); }
 .pista span::after { content: "·"; font-size: 22px; line-height: 1; color: var(--acc); }
 @keyframes cinta { to { transform: translateX(-50%); } }
 
+/* CASILLA DE PRIVACIDAD */
+.casilla { display: flex; align-items: flex-start; gap: 10px; font-size: 12px; color: var(--mut); line-height: 1.6; cursor: pointer; }
+.casilla input { margin-top: 3px; accent-color: var(--acc); flex-shrink: 0; }
+.casilla a { color: var(--acc); }
+
+/* PÁGINAS LEGALES */
+.legal { max-width: 820px; margin: 0 auto; padding: 140px 7% 80px; }
+.legal h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 700; letter-spacing: -.04em; line-height: 1.15; margin-bottom: 8px; }
+.legal .fecha { font-size: 13px; color: var(--mut); margin-bottom: 40px; }
+.legal h3 { font-size: 18px; margin: 34px 0 10px; letter-spacing: -.3px; }
+.legal p, .legal li { font-size: 15px; color: var(--mut); line-height: 1.9; }
+.legal ul { padding-left: 20px; margin: 10px 0; }
+.legal a { color: var(--acc); }
+
 /* RESPONSIVE */
 @media (max-width: 1000px) {
     .contenedor-servicios, .contenedor-proceso { grid-template-columns: repeat(2, 1fr); }

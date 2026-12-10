@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://escaalante24.es/sitemap.xml

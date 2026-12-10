@@ -1,6 +1,3 @@
-/* ==========================
-   MENÚ DE NAVEGACIÓN
-========================== */
 document.documentElement.classList.add("js");
 
 const botonMenu = document.getElementById("menu-toggle");
@@ -28,10 +25,6 @@ if (botonMenu && menu) {
     window.addEventListener("resize", function () { if (window.innerWidth > 860) cerrarMenu(); });
 }
 
-
-/* ==========================
-   TEMA CLARO / OSCURO
-========================== */
 const botonTema = document.getElementById("tema-toggle");
 if (botonTema) {
     botonTema.addEventListener("click", function () {
@@ -43,10 +36,6 @@ if (botonTema) {
     });
 }
 
-
-/* ==========================
-   SCROLL: BARRA, CABECERA Y SECCIÓN ACTIVA
-========================== */
 const cabecera = document.getElementById("cabecera");
 const progreso = document.getElementById("progreso");
 
@@ -73,9 +62,6 @@ const observadorSeccion = new IntersectionObserver(function (entradas) {
 secciones.forEach(function (s) { observadorSeccion.observe(s); });
 
 
-/* ==========================
-   APARICIÓN SUAVE DE ELEMENTOS
-========================== */
 const elementos = document.querySelectorAll(".reveal");
 elementos.forEach(function (el) {
     const hermanos = Array.prototype.slice.call(el.parentElement.children).filter(function (h) { return h.classList.contains("reveal"); });
@@ -91,10 +77,6 @@ const observadorReveal = new IntersectionObserver(function (entradas) {
 }, { threshold: 0.12 });
 elementos.forEach(function (el) { observadorReveal.observe(el); });
 
-
-/* ==========================
-   BRILLO QUE SIGUE AL CURSOR
-========================== */
 document.querySelectorAll(".tarjeta-servicio, .grupo-habilidad, .paso-proceso").forEach(function (t) {
     t.addEventListener("pointermove", function (e) {
         const r = t.getBoundingClientRect();
@@ -103,10 +85,6 @@ document.querySelectorAll(".tarjeta-servicio, .grupo-habilidad, .paso-proceso").
     });
 });
 
-
-/* ==========================
-   FORMULARIO (envío sin salir de la página)
-========================== */
 const form = document.getElementById("form-contacto");
 const estado = document.getElementById("estado-form");
 

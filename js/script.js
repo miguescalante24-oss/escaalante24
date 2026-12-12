@@ -112,3 +112,21 @@ if (form && window.fetch) {
         boton.disabled = false;
     });
 }
+
+/* VISOR DE CV */
+const visor = document.getElementById("visor-cv");
+const marco = visor.querySelector("iframe");
+
+function abrirCV() {
+    marco.src = marco.dataset.src;
+    visor.hidden = false;
+    document.body.style.overflow = "hidden";
+}
+function cerrarCV() {
+    visor.hidden = true;
+    document.body.style.overflow = "";
+}
+document.getElementById("abrir-cv").addEventListener("click", abrirCV);
+document.getElementById("cerrar-cv").addEventListener("click", cerrarCV);
+visor.addEventListener("click", function (e) { if (e.target === visor) cerrarCV(); });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !visor.hidden) cerrarCV(); });

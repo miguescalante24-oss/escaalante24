@@ -265,8 +265,9 @@
       <p>Me gusta cuidar los detalles, buscar soluciones prácticas y crear experiencias digitales que no solo tengan una buena apariencia, sino que también sean fáciles de utilizar.</p>
       <p>Estoy en constante aprendizaje y abierto a nuevos proyectos que me permitan seguir creciendo profesionalmente.</p>
       <div class="acciones-portada">
-        <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer" class="boton">LINKEDIN</a>
+        <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer" class="boton boton-secundario">LINKEDIN</a>
         <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer" class="boton boton-secundario">GITHUB</a>
+        <button type="button" class="boton boton-secundario" id="abrir-cv">VER CV</button>
       </div>
     </div>
     <div class="tarjeta-identidad reveal">
@@ -371,6 +372,17 @@
   </div>
   <a href="#inicio">VOLVER ARRIBA</a>
 </footer>
+
+<div class="visor" id="visor-cv" hidden>
+  <div class="visor-caja" role="dialog" aria-modal="true" aria-label="Currículum">
+    <div class="visor-barra">
+      <span>Currículum</span>
+      <a href="docs/cv-miguel-angel-escalante.pdf" download>Descargar</a>
+      <button type="button" id="cerrar-cv" aria-label="Cerrar">✕</button>
+    </div>
+    <iframe src="" data-src="cv-miguel-angel-escalante.pdf" title="Currículum de Miguel Ángel Escalante Rodríguez"></iframe>
+  </div>
+</div>
 
 <script src="js/script.js"></script>
 </body>

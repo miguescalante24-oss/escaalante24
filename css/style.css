@@ -188,6 +188,18 @@ footer a:hover { color: var(--acc); }
 .legal ul { padding-left: 20px; margin: 10px 0; }
 .legal a { color: var(--acc); }
 
+/* VISOR DE CV */
+.visor { position: fixed; inset: 0; z-index: 3000; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(0,0,0,.6); }
+.visor[hidden] { display: none; }
+.visor-caja { display: flex; flex-direction: column; width: 100%; max-width: 900px; height: 100%; background: var(--card); border-radius: 8px; overflow: hidden; }
+.visor-barra { display: flex; align-items: center; gap: 16px; padding: 12px 16px; border-bottom: 1px solid var(--linea); font-size: 13px; font-weight: 700; }
+.visor-barra span { flex: 1; }
+.visor-barra a { color: var(--acc); text-decoration: none; }
+.visor-barra button { width: 36px; height: 36px; border: 1px solid var(--linea); border-radius: 5px; background: transparent; color: var(--txt); font-size: 16px; cursor: pointer; }
+.visor-barra button:hover { background: var(--bg2); }
+.visor iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+@media (max-width: 640px) { .visor { padding: 0; } .visor-caja { border-radius: 0; } }
+
 /* RESPONSIVE */
 @media (max-width: 1000px) {
     .contenedor-servicios, .contenedor-proceso { grid-template-columns: repeat(2, 1fr); }

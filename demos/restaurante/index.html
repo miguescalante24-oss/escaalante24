@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Casa Olivar · Proyecto de ejemplo</title>
+<meta name="description" content="Web de ejemplo para un restaurante, creada por Escaalante24.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#faf6ef;--bg2:#f1e9dc;--ink:#2b2118;--mut:#6f6254;--acc:#b5532f;--linea:#e3d8c6;--serif:Georgia,'Times New Roman',serif}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit}
+.demo{background:#252a27;color:#fff;text-align:center;font-size:12px;padding:9px 12px}
+.demo a{color:#a4c4a9;font-weight:700}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 8%;border-bottom:1px solid var(--linea)}
+.logo{font-family:var(--serif);font-size:24px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;font-size:13px;color:var(--mut)}
+nav a:hover{color:var(--acc)}
+.hero{padding:110px 8% 100px;text-align:center;background:linear-gradient(var(--bg2),var(--bg))}
+.hero small{letter-spacing:3px;font-size:12px;color:var(--acc);font-weight:700}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,8vw,86px);line-height:1.05;margin:18px 0 20px}
+.hero p{max-width:520px;margin:0 auto 32px;color:var(--mut);font-size:17px}
+.btn{display:inline-block;padding:14px 28px;background:var(--acc);color:#fff;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.5px;border-radius:3px}
+.btn:hover{filter:brightness(.92)}
+section{padding:90px 8%}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4vw,44px);text-align:center;margin-bottom:12px}
+.sub{text-align:center;color:var(--mut);margin-bottom:50px}
+.carta{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1000px;margin:0 auto}
+.carta h3{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--acc);border-bottom:1px solid var(--linea);padding-bottom:10px;margin-bottom:18px}
+.plato{display:flex;justify-content:space-between;gap:14px;margin-bottom:16px}
+.plato b{font-weight:700;font-size:15px}
+.plato em{display:block;font-style:normal;font-size:13px;color:var(--mut)}
+.plato span{font-family:var(--serif);white-space:nowrap}
+.info{background:var(--bg2)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1000px;margin:0 auto;text-align:center}
+.cols h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:10px}
+.cols p{color:var(--mut);font-size:15px}
+footer{padding:28px 8%;text-align:center;font-size:12px;color:var(--mut);border-top:1px solid var(--linea)}
+@media(max-width:800px){nav{display:none}.carta,.cols{grid-template-columns:1fr}section{padding:70px 7%}}
+</style>
+</head>
+<body>
+<div class="demo">Proyecto de ejemplo con datos ficticios · Creado por Escaalante24 · <a href="../../index.html#proyectos">← Volver al portfolio</a></div>
+<header>
+  <a class="logo" href="#">Casa <span>Olivar</span></a>
+  <nav><a href="#carta">Carta</a><a href="#horario">Horario</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+<div class="hero">
+  <small>COCINA DE MERCADO · DESDE 1998</small>
+  <h1>Sabores de siempre,<br>a fuego lento</h1>
+  <p>Producto de temporada, recetas de casa y un trato cercano. Ven a comer como en familia.</p>
+  <a class="btn" href="#carta">VER LA CARTA</a>
+</div>
+<section id="carta">
+  <h2>Nuestra carta</h2>
+  <p class="sub">Platos para compartir, elaborados cada día.</p>
+  <div class="carta">
+    <div><h3>Para empezar</h3>
+      <div class="plato"><div><b>Croquetas caseras</b><em>De jamón, seis unidades</em></div><span>9 €</span></div>
+      <div class="plato"><div><b>Ensaladilla de la casa</b><em>Con ventresca de atún</em></div><span>8 €</span></div>
+      <div class="plato"><div><b>Salmorejo</b><em>Con huevo y virutas de jamón</em></div><span>7 €</span></div>
+    </div>
+    <div><h3>Principales</h3>
+      <div class="plato"><div><b>Arroz meloso de verduras</b><em>Mínimo dos personas</em></div><span>14 €</span></div>
+      <div class="plato"><div><b>Presa ibérica a la brasa</b><em>Con patatas panaderas</em></div><span>17 €</span></div>
+      <div class="plato"><div><b>Bacalao confitado</b><em>Sobre pisto de la huerta</em></div><span>16 €</span></div>
+    </div>
+    <div><h3>Postres</h3>
+      <div class="plato"><div><b>Tarta de queso</b><em>Al horno, con frutos rojos</em></div><span>6 €</span></div>
+      <div class="plato"><div><b>Torrija caramelizada</b><em>Con helado de vainilla</em></div><span>6 €</span></div>
+      <div class="plato"><div><b>Flan de huevo</b><em>Receta de la abuela</em></div><span>5 €</span></div>
+    </div>
+  </div>
+</section>
+<section class="info" id="horario">
+  <h2>Ven a vernos</h2>
+  <p class="sub">Reserva tu mesa y nosotros nos encargamos del resto.</p>
+  <div class="cols">
+    <div><h3>Horario</h3><p>Martes a sábado<br>13:00 – 16:00 · 20:00 – 23:30<br>Domingo: 13:00 – 16:30<br>Lunes cerrado</p></div>
+    <div><h3>Dónde estamos</h3><p>Calle Ejemplo, 12<br>00000 Ciudad Ficticia</p></div>
+    <div><h3 id="contacto">Reservas</h3><p>Teléfono: 000 000 000<br>reservas@ejemplo.com</p><p style="margin-top:14px"><a class="btn" href="#contacto">RESERVAR MESA</a></p></div>
+  </div>
+</section>
+</main>
+<footer>© Casa Olivar · Web de ejemplo diseñada por <a href="../../index.html">Escaalante24</a>. Todos los datos son ficticios.</footer>
+</body>
+</html>

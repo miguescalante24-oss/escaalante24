@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#111111">
+
+    <title>En mantenimiento | Escaalante24</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #111111;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 25px;
+        }
+
+        .contenedor {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        .marca {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 65px;
+        }
+
+        .marca span {
+            color: #999999;
+        }
+
+        .linea {
+            width: 45px;
+            height: 3px;
+            background: #ffffff;
+            margin: 0 auto 30px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 7vw, 58px);
+            font-weight: 700;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .descripcion {
+            color: #aaaaaa;
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .estado {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 40px;
+            padding: 10px 16px;
+            border: 1px solid #333333;
+            border-radius: 30px;
+            color: #cccccc;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .punto {
+            width: 7px;
+            height: 7px;
+            background: #d6a64f;
+            border-radius: 50%;
+        }
+
+        footer {
+            margin-top: 100px;
+            color: #666666;
+            font-size: 12px;
+        }
+
+        @media (max-width: 480px) {
+            .marca {
+                margin-bottom: 50px;
+            }
+
+            footer {
+                margin-top: 75px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <div class="marca">
+            ESCAALANTE<span>24</span>
+        </div>
+
+        <div class="linea"></div>
+
+        <h1>Volvemos pronto.</h1>
+
+        <p class="descripcion">
+            Estamos realizando algunos trabajos de mantenimiento
+            para mejorar nuestra web. Volveremos a estar disponibles
+            en cuanto terminemos.
+        </p>
+
+        <div class="estado">
+            <span class="punto"></span>
+            Web en mantenimiento
+        </div>
+
+        <footer>
+            © 2026 Escaalante24 · Desarrollador web freelance
+        </footer>
+
+    </main>
+
+</body>
+</html>

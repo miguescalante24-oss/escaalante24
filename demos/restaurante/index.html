@@ -50,13 +50,17 @@ input:focus,select:focus{outline:2px solid var(--acc)}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1000px;margin:0 auto;text-align:center}
 .cols h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:8px}.cols p{color:var(--mut);font-size:15px}
 footer{padding:28px 8%;text-align:center;font-size:12px;color:var(--mut);border-top:1px solid var(--linea)}
+.idioma-actual {
+    opacity: 0.6;
+    cursor: default;
+}
 @media(max-width:800px){.dos,.carta,.cols{grid-template-columns:1fr}.galeria{grid-template-columns:1fr 1fr}section{padding:70px 7%}.btn.o{margin:10px 0 0}}
 </style>
 </head>
 <body>
 <div class="demo">Proyecto de ejemplo con datos ficticios · Creado por Escaalante24 · <a href="../../index.html#proyectos">Volver al portfolio</a></div>
 <header><a class="logo" href="#">Casa <span>Olivar</span></a>
-<nav><a href="#historia">Nosotros</a><a href="#carta">Carta</a><a href="#galeria">Galería</a><a href="#reservas">Reservas</a><a href="#horario">Horario</a></nav></header>
+<nav><a href="#historia">Nosotros</a><a href="#carta">Carta</a><a href="#galeria">Galería</a><a href="#reservas">Reservas</a><a href="#horario">Horario</a><a href="en.html">EN</a><a href="#" class="idioma-actual" onclick="return false;">ES</a></nav></header>
 <main>
 <div class="hero"><img src="../../img/restaurante-olivar-upscale.jpg" alt="" onerror="this.remove()">
 <div><small>COCINA DE MERCADO · DESDE 1998</small><h1>Sabores de siempre,<br>a fuego lento</h1>

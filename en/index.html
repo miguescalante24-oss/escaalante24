@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Escaalante24 · Miguel Ángel Escalante: web developer in training. Modern website design and development for restaurants, hospitality, weddings, events and businesses.">
+
+<link rel="canonical" href="https://escaalante24.es/en/">
+<link rel="alternate" hreflang="es" href="https://escaalante24.es/">
+<link rel="alternate" hreflang="en" href="https://escaalante24.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://escaalante24.es/">
+
+<meta property="og:url" content="https://escaalante24.es/en/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Escaalante24 | Web Design & Development">
+<meta property="og:description" content="Ideas brought to life. Projects that connect.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://escaalante24.es/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Escaalante24: web design and development">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090b">
+
+<title>Escaalante24 | Web Design & Development</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23426b55'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23ffffff'%3E24%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<script>
+try {
+    var t = localStorage.getItem("tema");
+    if (t) document.documentElement.dataset.theme = t;
+} catch(e) {}
+</script>
+</head>
+
+<body>
+
+<div class="progreso" id="progreso"></div>
+
+<header id="cabecera">
+    <h1><a href="#inicio">ESCAALANTE<span>24</span></a></h1>
+
+    <nav id="menu" aria-label="Main navigation">
+        <a href="#inicio">HOME</a>
+        <a href="#servicios">SERVICES</a>
+        <a href="#habilidades">SKILLS</a>
+        <a href="#proyectos">PROJECTS</a>
+        <a href="#sobre-mi">ABOUT ME</a>
+        <a href="#proceso">PROCESS</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto" class="nav-cta">CONTACT</a>
+    </nav>
+
+    <div class="acciones-cabecera">
+        <a href="../index.html" class="tema-toggle idioma-toggle" aria-label="Switch to Spanish" title="Español">
+            <img src="../img/bandera-es.svg" alt="Español">
+        </a>
+        <button class="tema-toggle" id="tema-toggle" type="button" aria-label="Toggle light/dark theme">◐</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+</header>
+
+<main id="contenido">
+
+<!-- HERO -->
+<section id="inicio">
+    <div class="fondo-portada" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <p class="estado reveal">
+        <span class="punto"></span>
+        Open to new opportunities and projects
+    </p>
+
+    <p class="subtitulo reveal">WEB DESIGN & DEVELOPMENT</p>
+
+    <h2 class="reveal">Your digital presence <em>starts here.</em></h2>
+
+    <p class="texto-portada reveal">
+        I'm Miguel Ángel, a web developer in training. I design and build
+        modern, functional websites tailored to each business, with a
+        particular focus on hospitality, weddings and events.
+    </p>
+
+    <div class="acciones-portada reveal">
+        <a href="#contacto" class="boton">LET'S TALK</a>
+        <a href="#proyectos" class="boton boton-secundario">VIEW PROJECTS</a>
+    </div>
+</section>
+
+<div class="cinta" aria-hidden="true">
+    <div class="pista">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        <span>Responsive</span><span>Git</span><span>GitHub</span>
+        <span>Cloudflare Pages</span><span>Accessibility</span><span>UI Design</span>
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        <span>Responsive</span><span>Git</span><span>GitHub</span>
+        <span>Cloudflare Pages</span><span>Accessibility</span><span>UI Design</span>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section id="servicios">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">WHAT I CAN DO FOR YOU</p>
+        <h2>Services</h2>
+        <p>Digital solutions designed to improve your business or project's online presence.</p>
+
+        <div class="etiquetas sectores">
+            <span>Restaurants</span>
+            <span>Bars & Cafés</span>
+            <span>Hotels & Accommodation</span>
+            <span>Weddings</span>
+            <span>Events</span>
+            <span>Local Businesses</span>
+            <span>Professionals</span>
+        </div>
+    </div>
+
+    <div class="contenedor-servicios">
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">01</span>
+            <h3>Websites for Restaurants & Hospitality</h3>
+            <p>Websites for restaurants, bars, cafés and accommodation providers that want to be found online and encourage customers to visit.</p>
+            <ul class="lista-servicio">
+                <li>Clear digital menus, ready to be accessed via QR code.</li>
+                <li>Opening hours, location and map easily accessible.</li>
+                <li>Photo galleries showcasing food, premises and atmosphere.</li>
+                <li>Direct contact and reservations via phone, WhatsApp or email.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">02</span>
+            <h3>Wedding & Event Websites</h3>
+            <p>Websites for celebrations and event businesses, bringing all the essential information together in one easy-to-share link.</p>
+            <ul class="lista-servicio">
+                <li>Event schedules, venues and timings.</li>
+                <li>Photo galleries and RSVP sections.</li>
+                <li>Countdowns, maps and useful information for guests.</li>
+                <li>Custom designs that match the style of your celebration.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">03</span>
+            <h3>Website Redesign</h3>
+            <p>If your current website looks outdated, loads slowly or doesn't work properly on mobile devices, I can help give it a fresh new look.</p>
+            <ul class="lista-servicio">
+                <li>Review of what works and what needs improvement.</li>
+                <li>Modern design and clearer navigation.</li>
+                <li>Optimised for mobiles, tablets and desktops.</li>
+                <li>Improvements to loading speed and search engine visibility.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">04</span>
+            <h3>Business Websites</h3>
+            <p>Websites for companies, small businesses and professionals who want to showcase their services online and create a professional impression.</p>
+            <ul class="lista-servicio">
+                <li>Presentation of your business and services.</li>
+                <li>Responsive design for mobiles and desktops.</li>
+                <li>Information and contact sections.</li>
+                <li>Clear and intuitive navigation.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">05</span>
+            <h3>Landing Pages</h3>
+            <p>Pages designed to showcase an offer, promote a service or give visibility to a specific campaign, with a clear objective in mind.</p>
+            <ul class="lista-servicio">
+                <li>A clear presentation of your offer.</li>
+                <li>Design focused on the page's main objective.</li>
+                <li>Well-organised and easy-to-read information.</li>
+                <li>Visible contact details and call-to-action buttons.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+        <article class="tarjeta-servicio reveal">
+            <span class="numero-servicio">06</span>
+            <h3>Personal Portfolios</h3>
+            <p>Personal websites for professionals, students and creatives who want to showcase their work, skills and experience.</p>
+            <ul class="lista-servicio">
+                <li>Personal and professional introduction.</li>
+                <li>Project and work galleries.</li>
+                <li>Experience and skills sections.</li>
+                <li>Links to social media and contact details.</li>
+            </ul>
+            <a href="#contacto" class="enlace-servicio">GET IN TOUCH</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="habilidades">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">MY TOOLKIT</p>
+        <h2>Skills & <em>technologies</em></h2>
+        <p>The technologies I use to build websites and the ones I'm currently learning.</p>
+    </div>
+
+    <div class="contenedor-habilidades">
+
+        <article class="grupo-habilidad reveal">
+            <h3>Frontend</h3>
+            <div class="etiquetas">
+                <span>Semantic HTML5</span>
+                <span>CSS3 · Grid & Flexbox</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+                <span>CSS Animations</span>
+                <span>Basic Accessibility</span>
+            </div>
+        </article>
+
+        <article class="grupo-habilidad reveal">
+            <h3>Tools</h3>
+            <div class="etiquetas">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Cloudflare Pages</span>
+                <span>Formspree</span>
+                <span>Google Fonts</span>
+            </div>
+        </article>
+
+        <article class="grupo-habilidad reveal">
+            <h3>Currently Learning · Web Development</h3>
+            <div class="etiquetas">
+                <span>Programming</span>
+                <span>Databases & SQL</span>
+                <span>Backend Development</span>
+                <span>Web Frameworks</span>
+            </div>
+        </article>
+
+        <article class="grupo-habilidad reveal">
+            <h3>How I Work</h3>
+            <div class="etiquetas">
+                <span>Attention to Detail</span>
+                <span>Clear Communication</span>
+                <span>Continuous Learning</span>
+                <span>Problem Solving</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="proyectos">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">MY WORK</p>
+        <h2>My <em>projects</em></h2>
+        <p>A selection of projects I've worked on while exploring web design and development.</p>
+    </div>
+
+    <div class="contenedor-proyectos">
+
+        <article class="tarjeta-proyecto reveal">
+            <div class="imagen-proyecto">
+                <div class="navegador"><i></i><i></i><i></i><b>escaalante24.es</b></div>
+                <div class="pantalla">
+                    <div class="pantalla-vacia"><span>24</span><small>Escaalante</small></div>
+                    <img class="img-claro" src="../img/portfolio-claro.jpg" alt="Escaalante24 website in light mode" loading="lazy" onerror="this.remove()">
+                    <img class="img-oscuro" src="../img/portfolio-oscuro.jpg" alt="Escaalante24 website in dark mode" loading="lazy" onerror="this.remove()">
+                </div>
+            </div>
+
+            <div class="info-proyecto">
+                <p class="categoria-proyecto">PERSONAL PORTFOLIO</p>
+                <h3>Escaalante24</h3>
+                <p>My own portfolio: a custom-built website with no templates or frameworks, featuring light and dark themes, smooth animations and a working contact form.</p>
+                <div class="etiquetas">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>Formspree</span>
+                </div>
+                <a href="https://github.com/miguescalante24-oss/escaalante24" target="_blank" rel="noopener noreferrer">VIEW SOURCE CODE ON GITHUB</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-proyecto reveal">
+            <div class="imagen-proyecto">
+                <div class="navegador"><i></i><i></i><i></i><b>escaalante24.es/demos/restaurante</b></div>
+                <div class="pantalla">
+                    <div class="pantalla-vacia"><span>CO</span><small>Casa Olivar</small></div>
+                    <img src="../img/casa-olivar.jpg" alt="Casa Olivar restaurant website preview" loading="lazy" onerror="this.remove()">
+                </div>
+            </div>
+
+            <div class="info-proyecto">
+                <p class="categoria-proyecto">DEMO PROJECT · HOSPITALITY</p>
+                <h3>Casa Olivar</h3>
+                <p>A sample restaurant website featuring an introduction to the venue, a digital menu organised by category, opening hours and reservations. Designed to help visitors find what they need quickly, especially on mobile devices.</p>
+                <div class="etiquetas">
+                    <span>HTML5</span><span>CSS3</span><span>Responsive</span><span>Digital Menu</span>
+                </div>
+                <a href="../demos/restaurante/index.html">VIEW DEMO</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-proyecto reveal">
+            <div class="imagen-proyecto">
+                <div class="navegador"><i></i><i></i><i></i><b>escaalante24.es/demos/boda</b></div>
+                <div class="pantalla">
+                    <div class="pantalla-vacia"><span>L&D</span><small>Laura &amp; Daniel</small></div>
+                    <img src="../img/laura-daniel.jpg" alt="Laura and Daniel wedding website preview" loading="lazy" onerror="this.remove()">
+                </div>
+            </div>
+
+            <div class="info-proyecto">
+                <p class="categoria-proyecto">DEMO PROJECT · WEDDINGS & EVENTS</p>
+                <h3>Laura &amp; Daniel</h3>
+                <p>A sample wedding website featuring a countdown, event schedule, location and RSVP form, all in one easy-to-share link for guests.</p>
+                <div class="etiquetas">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+                </div>
+                <a href="../demos/boda/index.html">VIEW DEMO</a>
+            </div>
+        </article>
+
+        <a href="#contacto" class="proyecto-futuro reveal">
+            <span>+</span>
+            <h3>Your project could be next</h3>
+            <p>Tell me about your idea</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="sobre-mi">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">GET TO KNOW ME</p>
+        <h2>About <em>me</em></h2>
+    </div>
+
+    <div class="contenido-sobre-mi">
+
+        <div class="texto-sobre-mi reveal">
+            <h3>Turning ideas into digital experiences.</h3>
+
+            <p>I'm currently studying Web Application Development, developing my skills in web design and programming.</p>
+
+            <p>Through Escaalante24, I aim to turn ideas into modern, intuitive websites tailored to the needs of each project.</p>
+
+            <p>I enjoy paying attention to detail, finding practical solutions and creating digital experiences that not only look good but are also easy to use.</p>
+
+            <p>I'm constantly learning and open to new projects that allow me to grow professionally.</p>
+
+            <div class="acciones-portada">
+                <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer" class="boton boton-secundario">LINKEDIN</a>
+                <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer" class="boton boton-secundario">GITHUB</a>
+                <button type="button" class="boton boton-secundario" id="abrir-cv">VIEW CV</button>
+            </div>
+        </div>
+
+        <div class="tarjeta-identidad reveal">
+            <span class="identidad-etiqueta">WEB DESIGN & DEVELOPMENT</span>
+            <h3>ESCAALANTE<span>24</span></h3>
+            <div class="identidad-linea"></div>
+            <p class="identidad-frase">Ideas brought to life. Projects that connect.</p>
+
+            <div class="identidad-valores">
+                <div><span>01</span><p>CREATIVITY</p></div>
+                <div><span>02</span><p>COMMITMENT</p></div>
+                <div><span>03</span><p>ATTENTION TO DETAIL</p></div>
+            </div>
+
+            <span class="identidad-pie">ESCAALANTE24.ES</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="proceso">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">HOW I WORK</p>
+        <h2>A simple and <em>transparent</em> process</h2>
+        <p>Every project follows a series of steps to achieve a result tailored to your needs.</p>
+    </div>
+
+    <div class="contenedor-proceso">
+
+        <article class="paso-proceso reveal">
+            <span class="numero-proceso">01</span>
+            <h3>Initial Consultation</h3>
+            <p>We discuss your business, your goals and what you want to achieve with your website.</p>
+        </article>
+
+        <article class="paso-proceso reveal">
+            <span class="numero-proceso">02</span>
+            <h3>Planning & Design</h3>
+            <p>We define the website's structure, content and overall visual direction.</p>
+        </article>
+
+        <article class="paso-proceso reveal">
+            <span class="numero-proceso">03</span>
+            <h3>Development</h3>
+            <p>I build your website and make sure it works properly on desktops, tablets and mobile devices.</p>
+        </article>
+
+        <article class="paso-proceso reveal">
+            <span class="numero-proceso">04</span>
+            <h3>Review & Delivery</h3>
+            <p>We review the final result, make the agreed adjustments and prepare your website for publication.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">COMMON QUESTIONS</p>
+        <h2>Frequently asked <em>questions</em></h2>
+        <p>Here are some of the questions people often ask before getting started. If yours isn't here, feel free to contact me.</p>
+    </div>
+
+    <div class="contenedor-faq">
+
+        <details class="pregunta reveal">
+            <summary>How much does a website cost?</summary>
+            <p>It depends on what you need. A one-page website is different from a larger website with multiple sections. Tell me about your project and I'll prepare a tailored, no-obligation proposal.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>How long does it take to build a website?</summary>
+            <p>It depends on the size of the project and how quickly we can finalise the content and design. Once I understand your requirements, I'll give you a realistic timeframe.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>What do I need to get started?</summary>
+            <p>Just an idea of what you're looking for. If you already have a logo, text or photos, that's even better, but I can guide you through whatever is needed.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>Will my website work on mobile devices?</summary>
+            <p>Yes. All websites are designed with mobile devices in mind and tested on tablets and desktops as well.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>I already have a website. Can it be redesigned?</summary>
+            <p>Of course. I'll review your existing website, keep what works and give it a fresh, modern look that's fast and easy to use.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>Can you help with the domain and publishing?</summary>
+            <p>Yes. I'll guide you through the process and take care of getting your website published and working properly.</p>
+        </details>
+
+        <details class="pregunta reveal">
+            <summary>Can I request changes during development?</summary>
+            <p>Absolutely. Before starting, we'll agree on the main project requirements in writing. During development, we can make adjustments and changes to the agreed scope, provided both parties agree. Once the website has been delivered, any major changes or additional features outside the original agreement will be quoted and charged separately.</p>
+        </details>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contacto">
+    <div class="encabezado-seccion reveal">
+        <p class="subtitulo">LET'S GET STARTED</p>
+        <h2>Have a <em>project</em> in mind?</h2>
+        <p>Tell me what you need and let's talk about how I can help bring your project online.</p>
+    </div>
+
+    <div class="contenedor-contacto">
+
+        <div class="informacion-contacto reveal">
+            <h3>Let's talk about your project.</h3>
+
+            <p>Whether you already have a clear idea or need some guidance, I'd be happy to hear about your project.</p>
+
+            <p>Fill in the form and I'll get back to you to find out more about what you need.</p>
+
+            <p class="contacto-enlaces">
+                <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.instagram.com/miguesc___/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </p>
+        </div>
+
+        <form id="form-contacto" class="reveal" action="https://formspree.io/f/mdezneoj" method="POST">
+
+            <div class="campo-formulario">
+                <label for="nombre">Name</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Your name" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="servicio">What service do you need?</label>
+                <select id="servicio" name="servicio" required>
+                    <option value="">Select an option</option>
+                    <option value="Restaurant or hospitality website">Restaurant or hospitality website</option>
+                    <option value="Wedding or event website">Wedding or event website</option>
+                    <option value="Existing website redesign">Existing website redesign</option>
+                    <option value="Business website">Business website</option>
+                    <option value="Landing page">Landing page</option>
+                    <option value="Personal portfolio">Personal portfolio</option>
+                    <option value="Job opportunity">Job opportunity</option>
+                    <option value="Other project">Other project</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="mensaje">Tell me a little about your project</label>
+                <textarea id="mensaje" name="mensaje" rows="6" placeholder="Tell me what you have in mind..." required></textarea>
+            </div>
+
+            <label class="casilla">
+                <input type="checkbox" name="privacidad" required>
+                I have read and agree to the
+                <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+            </label>
+
+            <button type="submit" class="boton boton-enviar">SEND MESSAGE</button>
+
+            <p class="aviso-formulario" id="estado-form" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 ESCAALANTE24. ALL RIGHTS RESERVED.</p>
+
+    <div class="redes-sociales">
+        <a href="https://www.linkedin.com/in/miguel-angel-escalante/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+        <a href="https://github.com/miguescalante24-oss" target="_blank" rel="noopener noreferrer">GITHUB</a>
+        <a href="https://www.instagram.com/miguesc___/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        <a href="privacy.html">PRIVACY</a>
+    </div>
+
+    <a href="#inicio">BACK TO TOP</a>
+</footer>
+
+<!-- CV VIEWER -->
+<div class="visor" id="visor-cv" hidden>
+    <div class="visor-caja" role="dialog" aria-modal="true" aria-label="Curriculum Vitae">
+
+        <div class="visor-barra">
+            <span>Curriculum Vitae</span>
+            <a href="../docs/cv-miguel-angel-escalante.pdf" download>Download</a>
+            <button type="button" id="cerrar-cv" aria-label="Close">✕</button>
+        </div>
+
+        <iframe
+            src=""
+            data-src="../docs/cv-miguel-angel-escalante.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+            title="Miguel Ángel Escalante's Curriculum Vitae">
+        </iframe>
+
+    </div>
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Laura & Daniel · Example Project</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fbf9f4;--bg2:#f1efe6;--ink:#2f3a33;--mut:#6a766e;--acc:#6f8a76;--linea:#dfe3d8;--serif:Georgia,'Times New Roman',serif}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;text-align:center}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+.demo{background:#252a27;color:#fff;font-size:12px;padding:9px 12px}.demo a{color:#a4c4a9;font-weight:700}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:22px;padding:14px 5%;background:rgba(251,249,244,.95);border-bottom:1px solid var(--linea);overflow-x:auto}
+nav a{font-size:12px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:var(--mut);white-space:nowrap}nav a:hover{color:var(--acc)}
+.hero{position:relative;min-height:88vh;display:grid;place-content:center;padding:90px 7%;background:#3d4a42;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;opacity:.5}.hero>div{position:relative}
+.hero small{letter-spacing:4px;font-size:12px;font-weight:700;color:#cfe0d3}
+.hero h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(52px,11vw,120px);line-height:1.05;margin:18px 0}
+.hero h1 span{font-style:normal;color:#cfe0d3}
+.fecha{font-family:var(--serif);font-size:22px;margin-bottom:34px}
+.cuenta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.cuenta div{min-width:80px;padding:14px 8px;border:1px solid rgba(255,255,255,.4);border-radius:4px}
+.cuenta b{display:block;font-family:var(--serif);font-size:32px;font-weight:400;line-height:1.1}
+.cuenta small{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#dde}
+section{padding:90px 7%}.alt{background:var(--bg2)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:540px;margin:0 auto 46px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:980px;margin:0 auto;align-items:center;text-align:left}
+.dos.r .foto{order:2}.dos p{color:var(--mut);margin-bottom:14px}
+.foto{background:var(--linea);overflow:hidden;border-radius:4px;aspect-ratio:4/5}.foto.h{aspect-ratio:4/3}
+.hitos{max-width:540px;margin:0 auto;text-align:left}
+.hito{display:flex;gap:22px;padding:16px 0;border-bottom:1px solid var(--linea)}
+.hito b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--acc);min-width:64px}
+.hito p{font-size:15px}.hito strong{display:block}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:980px;margin:0 auto}.galeria .foto{aspect-ratio:3/4}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:980px;margin:0 auto}
+.info div{padding:26px 20px;background:#fff;border:1px solid var(--linea);border-radius:4px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--acc);margin-bottom:8px}.info p{font-size:14px;color:var(--mut)}
+#historia .foto img{object-position:30% center}
+form{max-width:480px;margin:0 auto;text-align:left;display:flex;flex-direction:column;gap:16px}
+label{font-size:13px;font-weight:700;display:flex;flex-direction:column;gap:7px}
+input,select,textarea{font:inherit;font-size:14px;padding:12px;border:1px solid var(--linea);border-radius:4px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc)}
+.btn{padding:14px 26px;background:var(--acc);color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.5px;border:0;border-radius:4px;cursor:pointer}.btn:hover{filter:brightness(.93)}
+#ok{font-family:var(--serif);font-size:20px;color:var(--acc);min-height:1.4em;text-align:center}
+footer{padding:28px 7%;font-size:12px;color:var(--mut);border-top:1px solid var(--linea)}
+.idioma-actual {
+    opacity: 0.6;
+    cursor: default;
+}
+@media(max-width:800px){.dos,.info{grid-template-columns:1fr}.dos.r .foto{order:0}.foto{aspect-ratio:4/3}.galeria{grid-template-columns:1fr 1fr}.galeria .foto{aspect-ratio:1}section{padding:70px 7%}}
+</style>
+</head>
+<body>
+
+<div class="demo">Example project with fictional details · Created by Escaalante24 · <a href="../../../en/index.html#projects">Back to portfolio</a></div>
+
+<nav>
+<a href="#historia">Our story</a>
+<a href="#programa">Schedule</a>
+<a href="#lugar">Venue</a>
+<a href="#galeria">Gallery</a>
+<a href="#info">Information</a>
+<a href="#rsvp">RSVP</a>
+<a href="index.html">ES</a>
+<a href="#" class="idioma-actual" onclick="return false;">EN</a>
+</nav>
+
+<main>
+
+<div class="hero">
+<img src="../../img/laura-daniel-portada.jpg" alt="" onerror="this.remove()">
+<div>
+<small>WE'RE GETTING MARRIED!</small>
+<h1>Laura <span>&</span> Daniel</h1>
+<p class="fecha">Saturday, June 12, 2027</p>
+<div class="cuenta">
+<div><b id="d">0</b><small>Days</small></div>
+<div><b id="h">0</b><small>Hours</small></div>
+<div><b id="m">0</b><small>Min</small></div>
+<div><b id="s">0</b><small>Sec</small></div>
+</div>
+</div>
+</div>
+
+<section id="historia">
+<div class="dos">
+<div class="foto">
+<img src="../../img/laura-daniel-historia.jpg" alt="Laura and Daniel" loading="lazy" onerror="this.remove()">
+</div>
+<div>
+<h2>Our story</h2>
+<p>We met in 2018 on a trip with friends, and we've been travelling together ever since. In 2025, Daniel popped the big question at the very same viewpoint where we shared our first hug.</p>
+<p>Now we want to celebrate the next chapter with the people we love most. Thank you for being part of it.</p>
+</div>
+</div>
+</section>
+
+<section class="alt" id="programa">
+<h2>The schedule</h2>
+<p class="sub">A day to celebrate together. Here's what's planned.</p>
+<div class="hitos">
+<div class="hito"><b>17:30</b><p><strong>Ceremony</strong>In the gardens of the venue.</p></div>
+<div class="hito"><b>18:30</b><p><strong>Welcome drinks</strong>Appetizers and live music.</p></div>
+<div class="hito"><b>20:30</b><p><strong>Wedding reception</strong>Dinner in the main hall.</p></div>
+<div class="hito"><b>23:00</b><p><strong>Dancing and open bar</strong>Let's celebrate until the end!</p></div>
+</div>
+</section>
+
+<section id="lugar">
+<div class="dos r">
+<div class="foto h">
+<img src="../../img/finca.jpg" alt="Finca Los Almendros" loading="lazy" onerror="this.remove()">
+</div>
+<div>
+<h2>Finca Los Almendros</h2>
+<p>Camino de Ejemplo, s/n · 00000 Ciudad Ficticia. A beautiful venue surrounded by countryside, just a few minutes from the city.</p>
+<p>There will be a free shuttle bus from the city centre at 16:45, with a return service at the end of the party.</p>
+</div>
+</div>
+</section>
+
+<section class="alt" id="galeria">
+<h2>Our memories</h2>
+<p class="sub">A few memories from our journey together.</p>
+<div class="galeria">
+<div class="foto"><img src="../../img/llaves.jpg" alt="Laura and Daniel" loading="lazy"></div>
+<div class="foto"><img src="../../img/bebe.jpg" alt="Laura and Daniel" loading="lazy"></div>
+<div class="foto"><img src="../../img/londres.jpg" alt="Laura and Daniel" loading="lazy"></div>
+</div>
+</section>
+
+<section id="info">
+<h2>Useful information</h2>
+<p class="sub">Everything you need to know for the big day.</p>
+<div class="info">
+<div><h3>Dress code</h3><p>Summer formal attire. Please avoid wearing white.</p></div>
+<div><h3>Accommodation</h3><p>Nearby hotels offer a special rate. Ask for the code "LYD2027".</p></div>
+<div><h3>Gifts</h3><p>Your presence is the best gift. If you'd like to give us something, we have an account for our honeymoon.</p></div>
+</div>
+</section>
+
+<section class="alt" id="rsvp">
+<h2>Will you be joining us?</h2>
+<p class="sub">Please RSVP by May 1 so we can make all the arrangements.</p>
+<form id="f">
+<label>Name<input required placeholder="Your name"></label>
+<label>Will you attend?
+<select required>
+<option value="">Please select</option>
+<option>Yes, I'll be there</option>
+<option>Sorry, I can't make it</option>
+</select>
+</label>
+<label>Number of guests<input type="number" min="0" max="5" value="0"></label>
+<label>Menu
+<select>
+<option>Meat</option>
+<option>Fish</option>
+<option>Vegetarian</option>
+</select>
+</label>
+<label>Allergies or dietary requirements<textarea rows="3" placeholder="Please let us know if you have any"></textarea></label>
+<button class="btn" type="submit">CONFIRM ATTENDANCE</button>
+<p id="ok" role="status"></p>
+</form>
+</section>
+
+</main>
+
+<footer>
+Example wedding website designed by <a href="../../../en/index.html">Escaalante24</a>. All details are fictional.
+</footer>
+
+<script>
+var meta=new Date("2027-06-12T17:30:00");
+function c(){
+var s=Math.floor(Math.max(0,meta-new Date())/1000);
+d.textContent=Math.floor(s/86400);
+h.textContent=Math.floor(s%86400/3600);
+m.textContent=Math.floor(s%3600/60);
+document.getElementById("s").textContent=s%60;
+}
+c();
+setInterval(c,1000);
+
+document.getElementById("f").onsubmit=function(e){
+e.preventDefault();
+document.getElementById("ok").textContent="Thank you! (This is a demo form: no information will be sent.)";
+this.reset();
+};
+</script>
+
+</body>
+</html>

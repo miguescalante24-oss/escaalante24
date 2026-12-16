@@ -236,3 +236,17 @@ footer a:hover { color: var(--acc); }
     .js .reveal { opacity: 1; transform: none; }
     .pista { animation: none; }
 }
+
+.idioma-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.idioma-toggle img {
+    width: 22px;
+    height: 15px;
+    display: block;
+    object-fit: cover;
+    border-radius: 2px;
+}
